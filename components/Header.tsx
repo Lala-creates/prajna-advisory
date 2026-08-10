@@ -1,18 +1,16 @@
-import Image from "next/image";
 import Link from "next/link";
 
 export default function Header() {
   return (
-    <header className="border-b border-white/15">
+    <header className="border-b border-white/15 bg-[#102A43]">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-6 lg:px-8">
         <Link href="/" className="flex items-center">
-          <Image
-            src="/prajna-logonew.png"
+          <img
+            src="https://prajna-advisory.pages.dev/prajna-logonew.png"
             alt="Prajna Advisory"
-            width={260}
-            height={90}
-            priority
-            className="h-auto w-[260px]"
+            width="260"
+            height="90"
+            className="block h-auto w-[260px]"
           />
         </Link>
 
